@@ -1,0 +1,18 @@
+{
+  "person_a": "Kurisu",
+  "person_b": "Hyouin",
+  "messages": [
+    {"sender": "b", "text": "Hey bro", "delay_after": 2.0},
+    {"sender": "a", "text": "yo", "delay_after": 1.5},
+    {"sender": "b", "text": "I fucked your mom last night lol", "delay_after": 2.5},
+    {"sender": "a", "text": "bruh", "delay_after": 1.8},
+    {"sender": "b", "text": "lmao", "delay_after": 1.5}
+  ],
+  "config": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "hold_at_end": 2.0
+  }
+}
+

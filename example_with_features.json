@@ -1,0 +1,45 @@
+{
+  "person_a": "Alice",
+  "person_b": "Bob",
+  "messages": [
+    {
+      "sender": "b",
+      "text": "Hey! Are you coming to the party tonight?",
+      "typing_duration": 1.5,
+      "delay_after": 2.0
+    },
+    {
+      "sender": "a",
+      "text": "Yes! What time does it start?",
+      "typing_duration": 1.0,
+      "delay_after": 1.5
+    },
+    {
+      "sender": "b",
+      "text": "Around 8pm. Can you bring some snacks?",
+      "typing_duration": 1.2,
+      "delay_after": 2.5
+    },
+    {
+      "sender": "a",
+      "text": "Sure thing! I'll bring chips and dip 😊",
+      "typing_duration": 0.8,
+      "delay_after": 1.8
+    },
+    {
+      "sender": "b",
+      "text": "Perfect! See you then!",
+      "typing_duration": 0.5,
+      "delay_after": 1.5
+    }
+  ],
+  "config": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "hold_at_end": 2.0,
+    "person_a_image": "alice.png",
+    "person_b_image": "bob.png"
+  }
+}
+
